@@ -22,5 +22,5 @@ This repository contains my JavaScript practice and learning notes as I build a 
 
 I'm **Vikash Kumar Rajbhar**, a B.Tech CSE student and aspiring frontend web developer based in Lucknow, India.
 
-- GitHub: [vikash-RV](https://github.com/vikash-RV)
+- GitHub: [vikash-rajbhar](https://github.com/vikash-rajbhar)
 - LinkedIn: [Vikash Kumar Rajbhar](https://www.linkedin.com/in/vikash-kumar-rajbhar-373426257)
